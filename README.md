@@ -141,4 +141,10 @@ A VCD waveform was also generated and inspected using EPWave.
 
 ## Author
 
-Add your name here.
+Jalla Yogeeswar Reddy
+## Simulation Waveform
+
+The following waveform shows the synchronous FIFO
+design during simulation using Icarus Verilog and EPWave.
+
+![Synchronous FIFO Waveform](waveforms/top_level_fifo_waveform.png)
